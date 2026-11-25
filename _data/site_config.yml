@@ -102,7 +102,7 @@ frontpage_goals_grid:
 frontpage_introduction_banner:
   title: frontpage.intro_title
   description: frontpage.intro_body
-goal_image_base: /open-sdg-abas-site-starter/assets/img/abas-goal-icons
+goal_image_base: /ABAS-Site/assets/img/abas-goal-icons
 goal_image_extension: png
 goals_page:
   title: general.goals
@@ -216,7 +216,7 @@ progress_status:
   status_types: []
 progressive_web_app: {}
 proxy_indicators: {}
-remote_data_prefix: https://test-abas.github.io/data/
+remote_data_prefix: https://maldives-nrp.github.io/ABAS-Data/
 reporting_status:
   title: status.reporting_status
   description: status.description
@@ -231,8 +231,8 @@ reporting_status:
     - value: notapplicable
       label: status.not_applicable
       hide_on_goal_pages: false
-repository_url_data: https://test-abas.github.io/data/
-repository_url_site: ''
+repository_url_data: https://github.com/Suriname-NRP/SDG-Data
+repository_url_site: https://github.com/Maldives-NRP/ABAS-Site
 search_index_boost: []
 search_index_extra_fields: []
 site_config_form:
