@@ -38,4 +38,4 @@ exclude:
   - README.md
   - LICENSE
 
-other_framework_domain: "https://maldives-nrp.github.io/SDG-Site/"
+other_framework_domain: "https://nrp-maldives.github.io/SDG-Site/"
