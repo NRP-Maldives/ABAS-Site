@@ -216,7 +216,7 @@ progress_status:
   status_types: []
 progressive_web_app: {}
 proxy_indicators: {}
-remote_data_prefix: https://maldives-nrp.github.io/ABAS-Data/
+remote_data_prefix: https://nrp-maldives.github.io/ABAS-Data/
 reporting_status:
   title: status.reporting_status
   description: status.description
@@ -231,8 +231,8 @@ reporting_status:
     - value: notapplicable
       label: status.not_applicable
       hide_on_goal_pages: false
-repository_url_data: https://github.com/Suriname-NRP/SDG-Data
-repository_url_site: https://github.com/Maldives-NRP/ABAS-Site
+repository_url_data: https://github.com/NRP-Maldives/SDG-Data
+repository_url_site: https://github.com/NRP-Maldives/ABAS-Site
 search_index_boost: []
 search_index_extra_fields: []
 site_config_form:
